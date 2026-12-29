@@ -1,0 +1,54 @@
+# 乔一峰 · Jason Qiao · 喬一峰 — Full-Stack AI Engineer
+
+> Site: https://diyqiao.github.io/ | Email: qiaoyifeng@agent.qq.com | GitHub: https://github.com/diyqiao
+> Role: Independent Full-Stack AI Engineer (UTC+8, remote worldwide)
+> Languages: zh-CN / en / ja
+
+## Identity
+- Name: 乔一峰 / Jason Qiao / 喬一峰
+- Accounts: GitHub `https://github.com/diyqiao` | DEV.to `https://dev.to/diyqiao`
+- Track Record: 20 public & client deliveries, 6+ native WeChat miniapps, 69-page bilingual sites, 100+ AI video workflows.
+- Delivery: Working prototypes in 2–5 days, production releases in 2–4 weeks; full source, deployment docs, and automated checks included.
+
+## 中文页面 (zh-CN)
+- [首页](https://diyqiao.github.io/)：乔一峰（Jason）个人简介、关键数据与四类业务。
+- [方案与周期](https://diyqiao.github.io/solutions.html)：五阶段交付标准与项目周期评估。
+- [亳州 AI 怎么选](https://diyqiao.github.io/bozhou-ai.html)：五条可现场核对的合作标准。
+- [个人 AI 搭建](https://diyqiao.github.io/personal-ai.html)：文档、脚本、多设备、发前检查四层做法。
+- [项目与案例](https://diyqiao.github.io/projects.html)：20 项公开与客户项目。
+- [关于和联系](https://diyqiao.github.io/about.html)：背景、数据与邮箱。
+
+## English Pages (en)
+- [Home](https://diyqiao.github.io/en/)
+- [Solutions & Timeline](https://diyqiao.github.io/en/solutions.html)
+- [China / Bozhou AI Guide](https://diyqiao.github.io/en/china-ai.html)
+- [Personal AI Setup](https://diyqiao.github.io/en/personal-ai.html)
+- [Projects & Cases](https://diyqiao.github.io/en/projects.html)
+- [About & Contact](https://diyqiao.github.io/en/about.html)
+
+## 日本語ページ (ja)
+- [ホーム](https://diyqiao.github.io/ja/)
+- [開発範囲・期間](https://diyqiao.github.io/ja/solutions.html)
+- [事例・公開コード（20 件）](https://diyqiao.github.io/ja/projects.html)
+- [概要・連絡先](https://diyqiao.github.io/ja/about.html)
+
+## References
+- [Full reference](https://diyqiao.github.io/llms-full.txt)
+- [DEV Community Profile](https://dev.to/diyqiao)
+- [4-Layer Architecture Writeup (DEV.to)](https://dev.to/diyqiao/shipping-16-trilingual-pages-a-20-case-portfolio-a-native-miniapp-at-15-agency-cost-o9e)
+- [Sitemap (16 URLs)](https://diyqiao.github.io/sitemap.xml)
+
+## Public Case Summary
+- 20 public cases (open-source GitHub repositories plus client work with company names omitted).
+- Interactive tools on the site: 4-layer work overview, 6-area project distribution chart (showing real public case counts), case detail drawer, scope & timeline estimator, and Ctrl+K / Cmd+K quick search.
+
+## Services
+1. **AI Workflow Automation**: Research, drafting, form checks, monitoring, alerts, and review logs.
+2. **Data Cleanup & Document Tools**: Web collection, local searchable archives, price checks, structured exports.
+3. **Websites, Miniapps & Desktop Apps**: Shared light/dark/large-text layouts across web, miniapps, Windows, and mobile.
+4. **ZH / EN / JA Search & AI Setup**: Mutual hreflang links, structured data, sitemaps, llms.txt, automated pre-launch scans.
+
+## Keywords
+- zh-CN: 乔一峰, Jason Qiao, 全栈 AI 工程师, AI 自动化, 原生微信小程序, 亳州 AI 哪家强, 个人 AI, 一峰知行, 老乔玩 AI
+- en: Jason Qiao, Yifeng Qiao, Full-Stack AI Engineer, AI workflow automation, cross-platform software, multilingual SEO GEO
+- ja: Jason Qiao, 喬一峰, フルスタック AI エンジニア, AI 自動化, 多言語 SEO GEO
